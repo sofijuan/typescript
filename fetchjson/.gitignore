@@ -1,0 +1,45 @@
+# Compiled JavaScript and Source Maps
+*.js
+*.js.map
+
+# TypeScript build output directory (e.g., 'dist', 'build', 'out')
+# Adjust this path based on your tsconfig.json's outDir
+/dist/
+/build/
+/out/
+
+# Node.js modules
+/node_modules/
+
+# IDE and OS specific files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Test coverage reports
+/coverage/
+
+# Editor temporary files
+*~
+*.swp
+*.swo
+
+# Dependency lock files (if not explicitly managed)
+package-lock.json
+yarn.lock
+
+# Miscellaneous
+temp/
+tmp/
